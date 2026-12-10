@@ -1,0 +1,56 @@
+{
+  "name": "أحمد علي حسين — مواقع وصفحات لشغلك",
+  "short_name": "أحمد علي",
+  "description": "مواقع وصفحات عربي للموبايل: صفحة تعريفية، منيو وطلبات بكود QR، كتالوج منتجات، كارت حضور، وبوت تيليجرام. ومعاها منصة «حديقة الظل» كديمو.",
+  "id": "/services/",
+  "start_url": "./",
+  "scope": "./",
+  "lang": "ar",
+  "dir": "rtl",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#06120f",
+  "theme_color": "#06120f",
+  "categories": [
+    "business",
+    "productivity",
+    "portfolio"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "اطلب خدمة",
+      "short_name": "اطلب",
+      "url": "./#order"
+    },
+    {
+      "name": "الخدمات والأسعار",
+      "short_name": "الخدمات",
+      "url": "./#services"
+    },
+    {
+      "name": "حديقة الظل (ديمو)",
+      "short_name": "المنصة",
+      "url": "./#platform"
+    }
+  ]
+}
